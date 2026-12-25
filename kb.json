@@ -1,1 +1,160 @@
-{"documents":[{"id":"panluma-rewards","tags":["panluma","medium","high","critical","reward","payout"],"text":"PanLuma policy v1.10: Medium $100-300, High $500-1,000, Critical $1,000-3,000, paid by bank wire or PayPal after validation and invoice.","title":"PanLuma rewards"},{"id":"panluma-scope","tags":["panluma","scope","tenant","rbac","oauth","mcp","api"],"text":"PanLuma scope includes app.panluma.ai, /api/v1/*, /mcp/*, JWT/OAuth, API keys, RBAC and tenant isolation. Test only your own accounts and workspaces.","title":"PanLuma scope"},{"id":"futureagi-rules","tags":["future","agi","hacks","deadline","submit","track","research"],"text":"Future AGI Hacks: free, global, solo or team 1-4, submit by 7 January 2027 11:59 PM IST from the Spaces dashboard. Every submission must use Future AGI to evaluate, guard or observe its agent.","title":"Future AGI Hacks rules"},{"id":"dzmm","tags":["dzmm","usdt","reward","scope"],"text":"DZMM rewards range 10-50,000 USDT for in-scope www.dzmm.ai and dzmm.io findings, paid after fix; check geographic eligibility before testing.","title":"DZMM"}]}
+{
+  "documents": [
+    {
+      "id": "panluma-rewards-v110",
+      "program": "panluma",
+      "topic": "rewards",
+      "version": "1.10",
+      "date": "2026-12-24",
+      "tags": [
+        "panluma",
+        "medium",
+        "high",
+        "critical",
+        "reward",
+        "payout",
+        "paid",
+        "wire",
+        "paypal",
+        "current",
+        "latest"
+      ],
+      "text": "PanLuma policy v1.10 (24 Dec 2026): Medium $100-300, High $500-1,000, Critical $1,000-3,000, paid by bank wire or PayPal after validation and invoice."
+    },
+    {
+      "id": "panluma-rewards-v19",
+      "program": "panluma",
+      "topic": "rewards",
+      "version": "1.9",
+      "date": "2026-11-01",
+      "tags": [
+        "panluma",
+        "medium",
+        "high",
+        "critical",
+        "reward",
+        "payout",
+        "old",
+        "previous",
+        "superseded"
+      ],
+      "text": "PanLuma policy v1.9 (1 Nov 2026, superseded): Medium $50-200, High $250-750, Critical $750-2,000."
+    },
+    {
+      "id": "panluma-scope",
+      "program": "panluma",
+      "topic": "scope",
+      "version": "1.10",
+      "date": "2026-12-24",
+      "tags": [
+        "panluma",
+        "scope",
+        "tenant",
+        "rbac",
+        "oauth",
+        "mcp",
+        "api",
+        "accounts",
+        "workspaces",
+        "own"
+      ],
+      "text": "PanLuma scope includes app.panluma.ai, /api/v1/*, /mcp/*, JWT/OAuth, API keys, RBAC and tenant isolation. Test only your own accounts and workspaces."
+    },
+    {
+      "id": "futureagi-rules",
+      "program": "futureagi",
+      "topic": "rules",
+      "version": "1",
+      "date": "2026-12-15",
+      "tags": [
+        "future",
+        "agi",
+        "hacks",
+        "deadline",
+        "submit",
+        "track",
+        "research",
+        "free",
+        "global",
+        "team",
+        "evaluate",
+        "solo"
+      ],
+      "text": "Future AGI Hacks: free, global, solo or team 1-4, submit by 7 January 2027 11:59 PM IST from the Spaces dashboard. Every submission must use Future AGI to evaluate, guard or observe its agent."
+    },
+    {
+      "id": "futureagi-prize",
+      "program": "futureagi",
+      "topic": "prize",
+      "version": "1",
+      "date": "2026-12-23",
+      "tags": [
+        "future",
+        "agi",
+        "hacks",
+        "prize",
+        "pool",
+        "reward",
+        "cash",
+        "total"
+      ],
+      "text": "Future AGI Hacks prize pool is $5,000 cash in total across winning projects; it is a hackathon prize pool, not a per-bug bounty."
+    },
+    {
+      "id": "dzmm-rewards",
+      "program": "dzmm",
+      "topic": "rewards",
+      "version": "1",
+      "date": "2026-12-11",
+      "tags": [
+        "dzmm",
+        "usdt",
+        "reward",
+        "scope",
+        "paid",
+        "fix",
+        "eligibility",
+        "geographic"
+      ],
+      "text": "DZMM rewards range 10-50,000 USDT for in-scope www.dzmm.ai and dzmm.io findings, paid after fix; check geographic eligibility before testing."
+    },
+    {
+      "id": "mediahuis-rewards",
+      "program": "mediahuis",
+      "topic": "rewards",
+      "version": "1",
+      "date": "2026-12-24",
+      "tags": [
+        "mediahuis",
+        "medium",
+        "high",
+        "critical",
+        "reward",
+        "euro",
+        "intigriti",
+        "exceptional"
+      ],
+      "text": "Mediahuis on Intigriti: Medium 250 euro, High 700 euro, Critical 900 euro, Exceptional 1,000 euro."
+    },
+    {
+      "id": "probly-rewards",
+      "program": "probly",
+      "topic": "rewards",
+      "version": "1",
+      "date": "2026-11-30",
+      "tags": [
+        "probly",
+        "p1",
+        "p2",
+        "p3",
+        "reward",
+        "usdc",
+        "usdt",
+        "max",
+        "first",
+        "valid"
+      ],
+      "text": "Probly bug bounty: P1 max 100,000 USDC/USDT, P2 max 20,000, P3 max 3,000; first valid report only."
+    }
+  ]
+}
